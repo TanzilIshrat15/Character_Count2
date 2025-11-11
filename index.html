@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Character Counter</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="theme-toggle">
+        <button id="themeBtn">🌙 Dark Mode</button>
+    </div>
+
+    <div class="container">
+        <h2>✨ Real-Time Character Counter</h2>
+
+        <textarea id="textarea" maxlength="150" placeholder="Start typing..."></textarea>
+
+        <div class="info">
+            <p>Total: <span id="total">0</span></p>
+            <p>Remaining: <span id="remain">150</span></p>
+        </div>
+
+        <div class="btn-group">
+            <button id="clearBtn" class="btn danger">Clear</button>
+            <button id="downloadBtn" class="btn primary">Download Text</button>
+        </div>
+    </div>
+
+   <script  src="script.js"></script>
+</body>
+</html>
